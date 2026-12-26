@@ -85,8 +85,8 @@ You need **Python 3.12+**, **uv**, and an **OpenAI API key** with access to the 
 ### 1. Get the project
 
 ```bash
-git clone https://github.com/Mohamad-Hachem/LangChain_Agent_Evaluation_System.git
-cd LangChain_Agent_Evaluation_System
+git clone https://github.com/kunalsingh286/Agent_Evaluation.git
+cd Agent_Evaluation
 uv sync --locked
 ```
 
